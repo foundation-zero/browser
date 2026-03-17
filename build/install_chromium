@@ -39,7 +39,7 @@ apt-get update && apt-get install -y  --no-install-recommends \
     mesa-vulkan-drivers \
     scrot \
     x11-xserver-utils \
-    xserver-xorg-input-evdev \
+    xserver-xorg-input-libinput \
     xserver-xorg-legacy \
     xserver-xorg-video-fbdev \
     xserver-xorg xinit \
